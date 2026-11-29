@@ -6,6 +6,26 @@ Proyecto de investigación formativa e ingeniería de software Full-Stack desarr
 
 ---
 
+## 👥 Integrantes del equipo
+
+| N.º | Carnet | Nombre completo | Usuario de GitHub |
+|---|---|---|---|
+| 1 | 27-4135-2022 | AGUILAR ASCENCIO DAVID ALEXIS | [@DavidAlexis28](https://github.com/DavidAlexis28) |
+| 2 | 25-2531-2022 | AMAYA HERNANDEZ ANGEL OTONIEL | [@Otoniel34](https://github.com/Otoniel34) |
+| 3 | 25-0574-2024 | LARA LOPEZ CESAR GONZALO | [@cesarlaralopezlaralopez-prog](https://github.com/cesarlaralopezlaralopez-prog) |
+| 4 | 17-0613-2024 | MENJIVAR CHAVEZ RICARDO FABIO | [@Fabio-Menjivar](https://github.com/Fabio-Menjivar) |
+| 5 | 25-4222-2024 | MIRANDA GUZMAN ERICK ARMANDO | [@erickmiranda2703-maker](https://github.com/erickmiranda2703-maker) |
+| 6 | 25-4370-2023 | MORENO MEJIA HECTOR ANTONIO | [@hector-more](https://github.com/hector-more) |
+| 7 | 25-4370-2023 | REYES RODRIGUEZ SILVIA ARELY | [@SilviaReyes05](https://github.com/SilviaReyes05) |
+
+**Docente:** Eliseo Ernesto Hernández Díaz
+
+**Institución:** Facultad de Informática y Ciencias Aplicadas – Universidad Tecnológica de El Salvador (UTEC).
+
+**Período académico:** 2026.
+
+---
+
 ## 🆕 Novedades de esta actualización (v2.0 – Persistencia Multimotor e Integración con Cloud Firestore)
 
 Esta versión incorpora mejoras importantes en la arquitectura, persistencia de datos, seguridad y gestión de inventario.
@@ -37,26 +57,6 @@ La arquitectura integra:
 - Control de disponibilidad y capacidad de transporte en tiempo real.
 
 Desde la exploración de hoteles y reservas mediante calendarios interactivos hasta los paneles administrativos con operaciones CRUD y el seguimiento de la capacidad de minibuses, Lumina ofrece una experiencia móvil moderna, adaptable y preparada para su distribución mediante una versión firmada de Android.
-
----
-
-## 👥 Integrantes del equipo
-
-| N.º | Carnet | Nombre completo | Usuario de GitHub |
-|---|---|---|---|
-| 1 | 27-4135-2022 | AGUILAR ASCENCIO DAVID ALEXIS | [@DavidAlexis28](https://github.com/DavidAlexis28) |
-| 2 | 25-2531-2022 | AMAYA HERNANDEZ ANGEL OTONIEL | [@Otoniel34](https://github.com/Otoniel34) |
-| 3 | 25-0574-2024 | LARA LOPEZ CESAR GONZALO | [@cesarlaralopezlaralopez-prog](https://github.com/cesarlaralopezlaralopez-prog) |
-| 4 | 17-0613-2024 | MENJIVAR CHAVEZ RICARDO FABIO | [@Fabio-Menjivar](https://github.com/Fabio-Menjivar) |
-| 5 | 25-4222-2024 | MIRANDA GUZMAN ERICK ARMANDO | [@erickmiranda2703-maker](https://github.com/erickmiranda2703-maker) |
-| 6 | 25-4370-2023 | MORENO MEJIA HECTOR ANTONIO | [@hector-more](https://github.com/hector-more) |
-| 7 | 25-4370-2023 | REYES RODRIGUEZ SILVIA ARELY | [@SilviaReyes05](https://github.com/SilviaReyes05) |
-
-**Docente:** Eliseo Ernesto Hernández Díaz
-
-**Institución:** Facultad de Informática y Ciencias Aplicadas – Universidad Tecnológica de El Salvador (UTEC).
-
-**Período académico:** 2026.
 
 ---
 
